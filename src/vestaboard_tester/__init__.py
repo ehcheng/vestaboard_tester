@@ -1,0 +1,2 @@
+"""Vestaboard Bit Character Tester."""
+

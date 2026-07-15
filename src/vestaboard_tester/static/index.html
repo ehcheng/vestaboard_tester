@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c8e6ef">
+  <title>Bit Character Test</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main>
+    <header class="topline">
+      <div><span class="brand-mark">VB</span><span>BIT CHARACTER TEST</span></div>
+      <div id="connection" class="status" role="status"><i></i> Connecting</div>
+    </header>
+
+    <section class="stage" aria-labelledby="character-name">
+      <div class="expected">
+        <span class="eyebrow">EXPECTED CHARACTER</span>
+        <div id="glyph" class="glyph">—</div>
+        <h1 id="character-name">Ready</h1>
+        <div id="code" class="code">CODE —</div>
+      </div>
+      <div class="run-state">
+        <div class="counter"><strong id="position">0</strong><span id="total">/ 64</span></div>
+        <div id="phase" class="phase">Configure the board connection to begin.</div>
+        <div class="progress-track"><div id="progress" class="progress"></div></div>
+        <div class="timing"><span>ELAPSED <b id="elapsed">00:00</b></span><span>NEXT <b id="next">—</b></span></div>
+      </div>
+    </section>
+
+    <section class="board-wrap" aria-label="Vestaboard frame preview">
+      <div id="board" class="board"></div>
+    </section>
+
+    <section class="controls" aria-label="Test controls">
+      <button id="previous" class="secondary" disabled>← Previous</button>
+      <button id="start" class="primary" disabled>Start test</button>
+      <button id="next-button" class="secondary" disabled>Next →</button>
+      <button id="replay" class="quiet" disabled>Replay current</button>
+      <button id="restart" class="quiet" disabled>Restart</button>
+      <button id="export" class="quiet" disabled>Export log</button>
+      <label class="dwell">Dwell <input id="dwell" type="number" min="0.5" max="30" step="0.5" value="3"> sec</label>
+    </section>
+    <p class="keys">Space: start/pause · ←/→: step · R: replay · Recording advances after verified writes.</p>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
+
