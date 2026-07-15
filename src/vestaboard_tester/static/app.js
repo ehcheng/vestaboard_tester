@@ -131,7 +131,7 @@ async function sendCurrent(source = "automatic") {
 }
 
 function scheduleAdvance() {
-  const dwell = Math.max(0.5, Number(ui.dwell.value) || 3) * 1000;
+  const dwell = Math.max(4, Number(ui.dwell.value) || 5) * 1000;
   timer = setTimeout(async () => {
     if (!running) return;
     if (index >= characters.length - 1) {

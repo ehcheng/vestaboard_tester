@@ -19,7 +19,9 @@ Edit `.env` with the board's reserved numeric IPv4 address and Local API key. Th
 uvicorn vestaboard_tester.app:app --reload
 ```
 
-Open <http://127.0.0.1:8000>. Keep the board and browser in the same video frame, choose a dwell time (3 seconds is the default), and select **Start test**. A complete 64-state run at 3 seconds plus write/verification time takes roughly 3–5 minutes.
+Open <http://127.0.0.1:8000>. Keep the board and browser in the same video frame, choose a physical settle time (5 seconds is the default), and select **Start test**. A complete 64-state run takes roughly 6 minutes.
+
+Do not run below 4 seconds. Local API readback reports the controller's requested matrix before every physical Bit has necessarily stopped moving. Faster writes can outrun the mechanism and build a queue that appears to stall on one character.
 
 Keep Uvicorn bound to `127.0.0.1` as shown. The app can drive the physical board and does not add its own authentication layer; do not expose it on `0.0.0.0` or a LAN interface.
 

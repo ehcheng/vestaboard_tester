@@ -40,11 +40,10 @@
       <button id="replay" class="quiet" disabled>Replay current</button>
       <button id="restart" class="quiet" disabled>Restart</button>
       <button id="export" class="quiet" disabled>Export log</button>
-      <label class="dwell">Dwell <input id="dwell" type="number" min="0.5" max="30" step="0.5" value="3"> sec</label>
+      <label class="dwell">Settle time <input id="dwell" type="number" min="4" max="30" step="0.5" value="5"> sec</label>
     </section>
-    <p class="keys">Space: start/pause · ←/→: step · R: replay · Recording advances after verified writes.</p>
+    <p class="keys">Space: start/pause · ←/→: step · R: replay · Each frame waits for controller verification, then physical settle time.</p>
   </main>
   <script src="/static/app.js" defer></script>
 </body>
 </html>
-
