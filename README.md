@@ -2,6 +2,8 @@
 
 A local, camera-friendly diagnostic that sends every physical Vestaboard character state to all 132 Bits. Each frame advances only after the Local API reports the requested 6×22 matrix.
 
+![Vestaboard Bit Character Tester interface](docs/vestaboard-bit-character-tester.jpg)
+
 > [!WARNING]
 > The automatic sequence did not work reliably in physical testing. A five-second settle time was much too short, and the Bits often cycled through many characters for each requested step. The Local API confirms the requested matrix, not that the physical mechanism has stopped. Treat the current app as an experimental manual test tool, not a reliable unattended diagnostic.
 
